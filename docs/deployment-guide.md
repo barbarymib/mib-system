@@ -94,9 +94,16 @@ git --version
 ### 1. Clone Repository
 
 ```bash
-git clone https://github.com/your-org/mib-technology-system.git
+# Clone the repository
+git clone https://github.com/YOUR_USERNAME/mib-technology-system.git
+cd mib-technology-system
+
+# Or if using SSH
+git clone git@github.com:YOUR_USERNAME/mib-technology-system.git
 cd mib-technology-system
 ```
+
+> **Note**: Replace `YOUR_USERNAME` with your actual GitHub username. The repository contains the complete MiB Technology System including backend API, web application, mobile app, and all deployment configurations.
 
 ### 2. Environment Configuration
 
@@ -317,12 +324,13 @@ sudo ufw enable
 2. **Deploy Application:**
 ```bash
 # Clone repository
-git clone https://github.com/your-org/mib-technology-system.git
+git clone https://github.com/YOUR_USERNAME/mib-technology-system.git
 cd mib-technology-system
 
 # Configure production environment
 cp backend/.env.example backend/.env
 cp web/.env.example web/.env
+cp database/.env.example database/.env
 # Edit .env files with production values
 
 # Deploy
@@ -840,8 +848,9 @@ docker-compose restart
 ### Getting Help
 
 **Community Support:**
-- GitHub Issues: [Repository Issues](https://github.com/your-org/mib-technology-system/issues)
-- Documentation: [Wiki](https://github.com/your-org/mib-technology-system/wiki)
+- GitHub Issues: [Repository Issues](https://github.com/YOUR_USERNAME/mib-technology-system/issues)
+- Documentation: [Wiki](https://github.com/YOUR_USERNAME/mib-technology-system/wiki)
+- Repository: [GitHub Repository](https://github.com/YOUR_USERNAME/mib-technology-system)
 
 **Commercial Support:**
 - Email: support@mib-technology.com
